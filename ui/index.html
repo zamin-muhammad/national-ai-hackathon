@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WhatsApp Outreach Pipeline</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <section id="welcome" class="welcome-screen">
+        <div class="welcome-copy">
+          <p class="eyebrow">Outreach workspace</p>
+          <h1>Welcome to your WhatsApp outreach control room</h1>
+          <p class="lead">
+            Review the pipeline, keep each stage visible, and move into the live process when you are ready.
+          </p>
+          <section class="target-card" aria-label="Target setup">
+            <div class="target-header">
+              <div>
+                <p class="eyebrow">Target setup</p>
+                <h2>Choose who to find</h2>
+              </div>
+              <span id="target-save-state" class="save-state">Loading</span>
+            </div>
+
+            <div class="target-builder">
+              <label>
+                <span>Business type</span>
+                <input id="target-type" type="text" placeholder="restaurants">
+              </label>
+              <label>
+                <span>Places</span>
+                <textarea id="target-places" rows="3" placeholder="dubai&#10;abu dhabi&#10;sharjah"></textarea>
+              </label>
+              <button id="build-targets" class="secondary-action" type="button">Build targets</button>
+            </div>
+
+            <label class="targets-editor">
+              <span>Search targets</span>
+              <textarea id="target-queries" rows="4" placeholder="restaurants in dubai"></textarea>
+            </label>
+            <button id="save-targets" class="primary-action" type="button">Save target</button>
+          </section>
+          <div class="welcome-actions">
+            <button id="enter-dashboard" class="primary-action" type="button">
+              Proceed to pipeline
+            </button>
+          </div>
+
+          <section class="rag-card" aria-label="Project knowledge helper">
+            <div class="target-header">
+              <div>
+                <p class="eyebrow">RAG helper</p>
+                <h2>Ask about this project</h2>
+              </div>
+              <span id="rag-state" class="save-state">Local only</span>
+            </div>
+            <label>
+              <span>Question</span>
+              <input id="rag-question" type="text" placeholder="How does the pipeline work?">
+            </label>
+            <button id="ask-rag" class="secondary-action" type="button">Ask helper</button>
+            <div id="rag-answer" class="rag-answer" hidden></div>
+          </section>
+        </div>
+
+        <div class="welcome-visual" aria-hidden="true">
+          <div class="visual-panel visual-panel-main">
+            <img src="stickers/a1.webp" alt="">
+            <div>
+              <span>Lead intake</span>
+              <strong>CSV to profile queue</strong>
+            </div>
+          </div>
+          <div class="visual-panel visual-panel-side">
+            <img src="stickers/a6.webp" alt="">
+            <div>
+              <span>Message agents</span>
+              <strong>Personalized WhatsApp drafts</strong>
+            </div>
+          </div>
+          <div class="visual-panel visual-panel-bottom">
+            <img src="stickers/a8.webp" alt="">
+            <div>
+              <span>Output</span>
+              <strong>Ready for Google Sheets</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="dashboard" class="shell dashboard" hidden>
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Live status</p>
+            <h1>WhatsApp Outreach Pipeline</h1>
+          </div>
+          <div class="topbar-actions">
+            <button id="back-home" class="secondary-action" type="button">Home</button>
+            <div id="state-pill" class="state-pill">Waiting</div>
+          </div>
+        </header>
+
+        <section class="control-strip" aria-label="Pipeline control">
+          <div>
+            <strong>Process control</strong>
+            <span id="target-summary">Monitoring starts after you choose to enter this workspace.</span>
+          </div>
+          <div class="control-actions">
+            <button id="edit-targets" class="secondary-action" type="button">Edit target</button>
+            <button id="refresh-status" class="secondary-action" type="button">Refresh status</button>
+          </div>
+        </section>
+
+        <section class="progress-wrap" aria-label="Pipeline progress">
+          <div id="progress-bar" class="progress-bar"></div>
+        </section>
+
+        <section id="complete-banner" class="complete-banner" hidden>
+          <strong>Pipeline complete</strong>
+          <span>All stages finished successfully.</span>
+        </section>
+
+        <section id="waiting" class="waiting">
+          Waiting for pipeline to start...
+        </section>
+
+        <section id="pipeline" class="pipeline" aria-live="polite"></section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

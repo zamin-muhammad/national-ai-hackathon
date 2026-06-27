@@ -1,0 +1,12 @@
+{
+  "scraper": "a1.webp",
+  "csv_prepare": "a2.webp",
+  "csv_reader": "a1.webp",
+  "filter": "a2.webp",
+  "phone_formatter": "a3.webp",
+  "validator": "a4.webp",
+  "profile_builder": "a5.webp",
+  "agent": "a6.webp",
+  "variation_check": "a7.webp",
+  "sheets_writer": "a8.webp"
+}

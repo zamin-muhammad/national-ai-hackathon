@@ -1,0 +1,21 @@
+Write a short WhatsApp message from a web designer to a local small business owner.
+
+Business details:
+Name: {name}
+Type of business: {category}
+Location: {location}
+Star rating: {star_rating} out of 5
+Number of reviews: {review_count}
+
+Rules you must follow:
+- Keep it under 120 words total
+- Include the business name in the very first sentence
+- End the message with a question
+- Do not include any links or URLs
+- Write like a real person texting, not a formal business email
+- Do not say anything like "I hope this message finds you well" or "Dear Sir/Madam"
+- Do not mention AI, templates, or automation
+- Reference one specific real detail about the business (its type, rating, or number of reviews)
+- Be direct, casual, and friendly
+
+Write only the message itself. No subject line. No preamble like "Here is the message:".
