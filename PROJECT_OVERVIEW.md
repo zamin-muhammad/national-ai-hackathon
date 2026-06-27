@@ -1,4 +1,6 @@
-# Project Overview
+# PHANTOM Overview
+
+PHANTOM stands for Prospect Harvesting, AI-powered Normalization, Targeting & Outreach Machine.
 
 ## What This Project Does
 

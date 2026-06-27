@@ -1,4 +1,16 @@
-# National AI Hackathon
+# PHANTOM
+
+Prospect Harvesting, AI-powered Normalization, Targeting & Outreach Machine
+
+## Acronym breakdown
+
+- P: Prospect discovery
+- H: Harvesting
+- A: AI message generation
+- N: Normalization
+- T: Targeting
+- O: Outreach
+- M: Machine
 
 An automated lead-generation pipeline that finds local businesses on Google Maps, filters for businesses without a website, normalizes contact data, generates personalized WhatsApp outreach messages with an LLM, and exports the final results to Google Sheets.
 
